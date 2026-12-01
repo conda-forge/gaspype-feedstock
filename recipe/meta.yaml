@@ -33,6 +33,8 @@ test:
     - pytest
     - pandas # Required for running all tests
     - cantera # Required for running all tests
+    - pytorch  # Required for testing the pytorch backend
+    - jax  # Required for testing the jax backend
   source_files:
     - pyproject.toml
     - README.md
